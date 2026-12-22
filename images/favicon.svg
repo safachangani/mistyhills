@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Misty Hills Resort">
+  <rect width="64" height="64" rx="14" fill="#183328"/>
+  <path d="M10 43 L25 22 L35 35 L43 26 L54 43 Z" fill="none" stroke="#C89D54" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 49 Q22 45 32 49 T52 49" fill="none" stroke="#F6F3EC" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="46" cy="17" r="4" fill="#C89D54"/>
+</svg>

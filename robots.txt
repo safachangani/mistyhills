@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with the live client domain when deploying
+Sitemap: https://mistyhillsdemo.example/sitemap.xml
